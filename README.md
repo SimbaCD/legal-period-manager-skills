@@ -1,5 +1,22 @@
 # 法律期间管理 Skills
 
+[![GitHub stars](https://img.shields.io/github/stars/SimbaCD/legal-period-manager-skills?style=social)](https://github.com/SimbaCD/legal-period-manager-skills/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/SimbaCD/legal-period-manager-skills?style=social)](https://github.com/SimbaCD/legal-period-manager-skills/forks)
+
+## ⭐ Star History
+
+下面的图来自 Star History，用于展示本仓库 GitHub stars 随时间的变化。新仓库或新项目一开始图表可能比较空，等有 stars 后会自然显示曲线。
+
+<p align="center">
+  <a href="https://star-history.com/#SimbaCD/legal-period-manager-skills&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=SimbaCD/legal-period-manager-skills&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=SimbaCD/legal-period-manager-skills&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=SimbaCD/legal-period-manager-skills&type=Date" />
+    </picture>
+  </a>
+</p>
+
 四个轻量级的 AI Skills，帮助法律从业者自动计算和管理案件期限。
 
 ## 📋 项目简介
